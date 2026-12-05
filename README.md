@@ -40,5 +40,6 @@
 | 2026-12-02 | 第 5 周第 1 天 | [2026-12-02-第5周第1天-引用类型-BufferPool-Redis单线程-防抖节流.md](./2026-12-02-第5周第1天-引用类型-BufferPool-Redis单线程-防抖节流.md) | 强/软/弱/虚引用；InnoDB Buffer Pool / 脏页 / checkpoint；Redis 单线程与 I/O 多线程；防抖 / 节流与幂等 |
 | 2026-12-03 | 第 5 周第 2 天 | [2026-12-03-第5周第2天-并发工具-金额精度-FactoryBean-TCP握手.md](./2026-12-03-第5周第2天-并发工具-金额精度-FactoryBean-TCP握手.md) | CountDownLatch / CyclicBarrier / Semaphore；DECIMAL 与金额精度；BeanFactory 与 FactoryBean；TCP 握手挥手与 TIME_WAIT / CLOSE_WAIT |
 | 2026-12-04 | 第 5 周第 3 天 | [2026-12-04-第5周第3天-锁升级-行锁与索引-v-model-ENTRYPOINT.md](./2026-12-04-第5周第3天-锁升级-行锁与索引-v-model-ENTRYPOINT.md) | synchronized 锁升级；InnoDB 行锁与索引；Vue3 组件 v-model；ENTRYPOINT 与 CMD |
+| 2026-12-05 | 第 5 周第 4 天 | [2026-12-05-第5周第4天-线程死锁-JOIN优化-配置类模式-CompositionAPI.md](./2026-12-05-第5周第4天-线程死锁-JOIN优化-配置类模式-CompositionAPI.md) | Java 线程死锁与 jstack；JOIN 与小表驱动大表；@Configuration Full / Lite；Composition API 与组合函数 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
