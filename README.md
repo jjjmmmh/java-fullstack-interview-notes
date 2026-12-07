@@ -42,5 +42,6 @@
 | 2026-12-04 | 第 5 周第 3 天 | [2026-12-04-第5周第3天-锁升级-行锁与索引-v-model-ENTRYPOINT.md](./2026-12-04-第5周第3天-锁升级-行锁与索引-v-model-ENTRYPOINT.md) | synchronized 锁升级；InnoDB 行锁与索引；Vue3 组件 v-model；ENTRYPOINT 与 CMD |
 | 2026-12-05 | 第 5 周第 4 天 | [2026-12-05-第5周第4天-线程死锁-JOIN优化-配置类模式-CompositionAPI.md](./2026-12-05-第5周第4天-线程死锁-JOIN优化-配置类模式-CompositionAPI.md) | Java 线程死锁与 jstack；JOIN 与小表驱动大表；@Configuration Full / Lite；Composition API 与组合函数 |
 | 2026-12-06 | 第 5 周第 5 天 | [2026-12-06-第5周第5天-直接内存-KEYS与SCAN-事务提交后事件-HTTPS.md](./2026-12-06-第5周第5天-直接内存-KEYS与SCAN-事务提交后事件-HTTPS.md) | 直接内存与 DirectByteBuffer；KEYS 与 SCAN；事务提交后事件；HTTPS / TLS 握手 |
+| 2026-12-07 | 第 5 周第 6 天 | [2026-12-07-第5周第6天-G1垃圾回收-依赖注入-SQL执行过程-WebSocket.md](./2026-12-07-第5周第6天-G1垃圾回收-依赖注入-SQL执行过程-WebSocket.md) | G1 的 Region / Young / Mixed / Full GC；构造器注入与 @Autowired / @Resource；SQL 执行过程；长轮询 / SSE / WebSocket |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
