@@ -43,5 +43,7 @@
 | 2026-12-05 | 第 5 周第 4 天 | [2026-12-05-第5周第4天-线程死锁-JOIN优化-配置类模式-CompositionAPI.md](./2026-12-05-第5周第4天-线程死锁-JOIN优化-配置类模式-CompositionAPI.md) | Java 线程死锁与 jstack；JOIN 与小表驱动大表；@Configuration Full / Lite；Composition API 与组合函数 |
 | 2026-12-06 | 第 5 周第 5 天 | [2026-12-06-第5周第5天-直接内存-KEYS与SCAN-事务提交后事件-HTTPS.md](./2026-12-06-第5周第5天-直接内存-KEYS与SCAN-事务提交后事件-HTTPS.md) | 直接内存与 DirectByteBuffer；KEYS 与 SCAN；事务提交后事件；HTTPS / TLS 握手 |
 | 2026-12-07 | 第 5 周第 6 天 | [2026-12-07-第5周第6天-G1垃圾回收-依赖注入-SQL执行过程-WebSocket.md](./2026-12-07-第5周第6天-G1垃圾回收-依赖注入-SQL执行过程-WebSocket.md) | G1 的 Region / Young / Mixed / Full GC；构造器注入与 @Autowired / @Resource；SQL 执行过程；长轮询 / SSE / WebSocket |
+| 2026-12-08 | 第 5 周第 7 天 | [2026-12-08-第5周第7天-逃逸分析-AQS-changebuffer-虚拟DOM.md](./2026-12-08-第5周第7天-逃逸分析-AQS-changebuffer-虚拟DOM.md) | 逃逸分析 / 标量替换 / 同步省略；AQS 的 state 与等待队列；InnoDB change buffer；虚拟 DOM 与 Vue 3 编译优化 |
+| 2026-12-09 | 第 6 周第 1 天 | [2026-12-09-第6周第1天-JMM-索引下推-布隆过滤器-僵尸进程.md](./2026-12-09-第6周第1天-JMM-索引下推-布隆过滤器-僵尸进程.md) | JMM 与 happens-before；索引下推 ICP；布隆过滤器；僵尸进程与孤儿进程 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
