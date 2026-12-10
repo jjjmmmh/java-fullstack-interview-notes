@@ -45,5 +45,6 @@
 | 2026-12-07 | 第 5 周第 6 天 | [2026-12-07-第5周第6天-G1垃圾回收-依赖注入-SQL执行过程-WebSocket.md](./2026-12-07-第5周第6天-G1垃圾回收-依赖注入-SQL执行过程-WebSocket.md) | G1 的 Region / Young / Mixed / Full GC；构造器注入与 @Autowired / @Resource；SQL 执行过程；长轮询 / SSE / WebSocket |
 | 2026-12-08 | 第 5 周第 7 天 | [2026-12-08-第5周第7天-逃逸分析-AQS-changebuffer-虚拟DOM.md](./2026-12-08-第5周第7天-逃逸分析-AQS-changebuffer-虚拟DOM.md) | 逃逸分析 / 标量替换 / 同步省略；AQS 的 state 与等待队列；InnoDB change buffer；虚拟 DOM 与 Vue 3 编译优化 |
 | 2026-12-09 | 第 6 周第 1 天 | [2026-12-09-第6周第1天-JMM-索引下推-布隆过滤器-僵尸进程.md](./2026-12-09-第6周第1天-JMM-索引下推-布隆过滤器-僵尸进程.md) | JMM 与 happens-before；索引下推 ICP；布隆过滤器；僵尸进程与孤儿进程 |
+| 2026-12-10 | 第 6 周第 2 天 | [2026-12-10-第6周第2天-Integer缓存-ORDERBY排序-路由模式-软硬链接.md](./2026-12-10-第6周第2天-Integer缓存-ORDERBY排序-路由模式-软硬链接.md) | Integer 缓存与自动装箱；ORDER BY 与 filesort；Vue Router hash 与 history 模式；软链接与硬链接 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
