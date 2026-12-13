@@ -48,5 +48,6 @@
 | 2026-12-10 | 第 6 周第 2 天 | [2026-12-10-第6周第2天-Integer缓存-ORDERBY排序-路由模式-软硬链接.md](./2026-12-10-第6周第2天-Integer缓存-ORDERBY排序-路由模式-软硬链接.md) | Integer 缓存与自动装箱；ORDER BY 与 filesort；Vue Router hash 与 history 模式；软链接与硬链接 |
 | 2026-12-11 | 第 6 周第 3 天 | [2026-12-11-第6周第3天-写时复制列表-跳表-COUNT-事务回滚规则.md](./2026-12-11-第6周第3天-写时复制列表-跳表-COUNT-事务回滚规则.md) | CopyOnWriteArrayList 写时复制；Redis ZSet 与跳表；COUNT(*) / COUNT(1) / COUNT(列)；Spring 事务回滚规则与 rollbackFor |
 | 2026-12-12 | 第 6 周第 4 天 | [2026-12-12-第6周第4天-对象布局-EXPLAIN-provide-inject-信号.md](./2026-12-12-第6周第4天-对象布局-EXPLAIN-provide-inject-信号.md) | 对象内存布局与对象头；EXPLAIN 执行计划；Vue3 provide / inject；Linux 信号与 kill / 退出码 |
+| 2026-12-13 | 第 6 周第 5 天 | [2026-12-13-第6周第5天-final关键字-自增主键-发布订阅-导航守卫.md](./2026-12-13-第6周第5天-final关键字-自增主键-发布订阅-导航守卫.md) | final / finally / finalize；AUTO_INCREMENT 自增主键与跳号；Redis 发布订阅与 Stream；Vue Router 导航守卫 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
