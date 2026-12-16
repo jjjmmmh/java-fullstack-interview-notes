@@ -51,5 +51,6 @@
 | 2026-12-13 | 第 6 周第 5 天 | [2026-12-13-第6周第5天-final关键字-自增主键-发布订阅-导航守卫.md](./2026-12-13-第6周第5天-final关键字-自增主键-发布订阅-导航守卫.md) | final / finally / finalize；AUTO_INCREMENT 自增主键与跳号；Redis 发布订阅与 Stream；Vue Router 导航守卫 |
 | 2026-12-14 | 第 6 周第 6 天 | [2026-12-14-第6周第6天-接口与抽象类-CHAR与VARCHAR-Bitmap与HyperLogLog-Teleport.md](./2026-12-14-第6周第6天-接口与抽象类-CHAR与VARCHAR-Bitmap与HyperLogLog-Teleport.md) | 接口与抽象类；CHAR 与 VARCHAR；Bitmap 与 HyperLogLog；Vue3 Teleport |
 | 2026-12-15 | 第 6 周第 7 天 | [2026-12-15-第6周第7天-LinkedHashMap与LRU-读写锁-LEFTJOIN条件-日志排查.md](./2026-12-15-第6周第7天-LinkedHashMap与LRU-读写锁-LEFTJOIN条件-日志排查.md) | LinkedHashMap 与 LRU；ReentrantReadWriteLock 读写锁；LEFT JOIN 的 ON 与 WHERE；Linux 日志排查 |
+| 2026-12-16 | 第 7 周第 1 天 | [2026-12-16-第7周第1天-阻塞队列-WHERE与HAVING-模板引用-自定义注解.md](./2026-12-16-第7周第1天-阻塞队列-WHERE与HAVING-模板引用-自定义注解.md) | 阻塞队列 BlockingQueue；WHERE 与 HAVING；Vue3 模板引用与 defineExpose；自定义注解与 @Retention |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
