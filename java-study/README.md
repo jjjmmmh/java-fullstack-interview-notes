@@ -57,5 +57,6 @@
 | 2026-12-17 | 第 7 周第 2 天 | [2026-12-17-第7周第2天-线程状态与wait和sleep-DELETE与TRUNCATE与DROP-动态组件-序列化.md](./2026-12-17-第7周第2天-线程状态与wait和sleep-DELETE与TRUNCATE与DROP-动态组件-序列化.md) | 线程状态与 wait / sleep；DELETE、TRUNCATE 与 DROP；Vue3 动态组件 component is；Java 序列化与 serialVersionUID |
 | 2026-12-18 | 第 7 周第 3 天 | [2026-12-18-第7周第3天-字符串拼接与常量池-Filter拦截器AOP-Redis哈希槽-Docker构建缓存.md](./2026-12-18-第7周第3天-字符串拼接与常量池-Filter拦截器AOP-Redis哈希槽-Docker构建缓存.md) | String / StringBuilder / StringBuffer 与字符串常量池；Filter、Interceptor 与 AOP；Redis 哈希槽与 CROSSSLOT；Docker 构建缓存与 .dockerignore |
 | 2026-12-19 | 第 7 周第 4 天 | [2026-12-19-第7周第4天-泛型擦除-联合索引最左前缀-MyBatis防注入-Vue3监听器.md](./2026-12-19-第7周第4天-泛型擦除-联合索引最左前缀-MyBatis防注入-Vue3监听器.md) | Java 泛型擦除与通配符（PECS）；MySQL 联合索引最左前缀与范围截断；MyBatis `#{}` 与 `${}` 防注入；Vue3 `watch` 与 `watchEffect` |
+| 2026-12-20 | 第 7 周第 5 天 | [2026-12-20-第7周第5天-动态代理-JVM溢出排查-缓存双写一致-Linux网络排查.md](./2026-12-20-第7周第5天-动态代理-JVM溢出排查-缓存双写一致-Linux网络排查.md) | JDK 与 CGLIB 动态代理；JVM 堆/元空间/栈溢出排查；Redis 与 MySQL 双写一致性；Linux 网络与 502/超时排查 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
