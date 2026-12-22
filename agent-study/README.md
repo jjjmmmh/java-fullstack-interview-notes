@@ -6,7 +6,7 @@
 
 根目录的 `README.md` 是两条学习线的总入口。Java 全栈八股文已归档到 `java-study/`。这条 Python / Agent 学习线的入口是本文件，课程文件都放在 `agent-study/` 下面。
 
-资料按天发布。下面的 6 个阶段是总览大纲，用来判断每一周在为什么而学、最后交到哪个项目里。每天的正文按发布进度补齐。当前进度是第 1 周第 5 天：Day 1 见 [第 1 周第 1 天](week-01/day-01/README.md)，Day 2 见 [第 1 周第 2 天](week-01/day-02/README.md)，Day 3 见 [第 1 周第 3 天](week-01/day-03/README.md)，Day 4 见 [第 1 周第 4 天](week-01/day-04/README.md)，今天读 [第 1 周第 5 天](week-01/day-05/README.md)。
+资料按天发布。下面的 6 个阶段是总览大纲，用来判断每一周在为什么而学、最后交到哪个项目里。每天的正文按发布进度补齐。当前进度是第 1 周第 6 天：Day 1 见 [第 1 周第 1 天](week-01/day-01/README.md)，Day 2 见 [第 1 周第 2 天](week-01/day-02/README.md)，Day 3 见 [第 1 周第 3 天](week-01/day-03/README.md)，Day 4 见 [第 1 周第 4 天](week-01/day-04/README.md)，Day 5 见 [第 1 周第 5 天](week-01/day-05/README.md)，今天读 [第 1 周第 6 天](week-01/day-06/README.md)。
 
 主线语言是 Python。第 7–8 周会对照了解 Spring AI / LangChain4j，方便在 Java 面试里讲清同一套工作流；课程作业和作品集仍用 Python 完成。
 
@@ -14,7 +14,7 @@
 
 | 阶段 | 周次 | 主题 | 交付物 | 状态 |
 | --- | --- | --- | --- | --- |
-| 1 | 第 1–2 周 | 建立 LLM 与 Prompt 基础 | 结构化「代码审查」小工具 | 进行中（Day 1–5 已发布） |
+| 1 | 第 1–2 周 | 建立 LLM 与 Prompt 基础 | 结构化「代码审查」小工具 | 进行中（Day 1–6 已发布） |
 | 2 | 第 3–4 周 | 完整 RAG 搜索系统 | 企业知识库问答 Agent | 未发布 |
 | 3 | 第 5–6 周 | Function Calling、Tool Use 与手写 Agent Loop | 智能客服工单 Agent + NL2SQL 只读查询模块 | 未发布 |
 | 4 | 第 7–8 周 | 用 LangGraph 做确定性工作流 | 可恢复、可审计、可追踪的工作流 | 未发布 |
@@ -36,7 +36,7 @@
 
 ### 第 1–2 周：建立 LLM 与 Prompt 基础
 
-**状态：** 进行中（Day 1–5 已发布）。Day 1 先把 Python 工程环境和一次大模型请求做扎实。Day 2 接着讲 Token、上下文窗口、流式输出和幻觉边界。Day 3 讲 Prompt 工程基础：任务拆解、角色约束、Few-shot 与 CoT。Day 4 讲结构化输出：把审查结果收成 JSON，用 JSON Schema 说明字段，再用 Pydantic 做运行时校验，失败时有限次重试或明确兜底。Day 5 讲 ReAct：推理和行动交替。用 Pydantic 约束每一步，本地只读工具查证代码，并写死步数上限、未知工具拦截、参数校验、Observation 截断和重复动作检测。结构化输出和代码审查小工具在这两周内完成。
+**状态：** 进行中（Day 1–6 已发布）。Day 1 先把 Python 工程环境和一次大模型请求做扎实。Day 2 接着讲 Token、上下文窗口、流式输出和幻觉边界。Day 3 讲 Prompt 工程基础：任务拆解、角色约束、Few-shot 与 CoT。Day 4 讲结构化输出：把审查结果收成 JSON，用 JSON Schema 说明字段，再用 Pydantic 做运行时校验，失败时有限次重试或明确兜底。Day 5 讲 ReAct：推理和行动交替。用 Pydantic 约束每一步，本地只读工具查证代码，并写死步数上限、未知工具拦截、参数校验、Observation 截断和重复动作检测。Day 6 讲 Temperature 等采样参数、Prompt 模板化与版本号，以及超时、错误分类、指数退避重试和明确失败兜底。结构化输出和代码审查小工具在这两周内完成。
 
 **学习内容**
 
@@ -384,5 +384,6 @@ git commit && git push 到 main
 | Day 3 | 2026-12-19 | Prompt 工程基础：任务拆解、角色约束、Few-shot 与 CoT | 进行中 / 待提交作业 | [学习资料](week-01/day-03/README.md) | [homework/](week-01/day-03/homework/) | [review.md](week-01/day-03/review.md) |
 | Day 4 | 2026-12-20 | 结构化输出与 Pydantic / JSON Schema 校验 | 进行中 / 待提交作业 | [学习资料](week-01/day-04/README.md) | [homework/](week-01/day-04/homework/) | [review.md](week-01/day-04/review.md) |
 | Day 5 | 2026-12-21 | ReAct 模式入门：推理与行动交替循环 | 进行中 / 待提交作业 | [学习资料](week-01/day-05/README.md) | [homework/](week-01/day-05/homework/) | [review.md](week-01/day-05/review.md) |
+| Day 6 | 2026-12-22 | Temperature 采样参数、Prompt 模板化与请求重试兜底机制 | 进行中 / 待提交作业 | [学习资料](week-01/day-06/README.md) | [homework/](week-01/day-06/homework/) | [review.md](week-01/day-06/review.md) |
 
-从 Day 1 开始：[第 1 周第 1 天](week-01/day-01/README.md)。当前进度：[第 1 周第 5 天](week-01/day-05/README.md)。
+从 Day 1 开始：[第 1 周第 1 天](week-01/day-01/README.md)。当前进度：[第 1 周第 6 天](week-01/day-06/README.md)。
