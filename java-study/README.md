@@ -61,5 +61,6 @@
 | 2026-12-21 | 第 7 周第 6 天 | [2026-12-21-第7周第6天-ThreadLocal-循环依赖三级缓存-MVCC隔离级别-Vue3响应式.md](./2026-12-21-第7周第6天-ThreadLocal-循环依赖三级缓存-MVCC隔离级别-Vue3响应式.md) | ThreadLocal 原理与内存泄漏；Spring 循环依赖与三级缓存；MySQL 隔离级别与 MVCC / 幻读；Vue3 ref / reactive 与 Proxy 响应式 |
 | 2026-12-22 | 第 7 周第 7 天 | [2026-12-22-第7周第7天-线程池-事务传播与失效-缓存三大问题-Docker多阶段构建.md](./2026-12-22-第7周第7天-线程池-事务传播与失效-缓存三大问题-Docker多阶段构建.md) | 线程池 7 参数与拒绝策略；Spring 事务传播行为与失效；Redis 缓存穿透 / 击穿 / 雪崩；Docker 多阶段构建与容器日志治理 |
 | 2026-12-23 | 第 8 周第 1 天 | [2026-12-23-第8周第1天-HashMap并发-类加载-B+树回表-Redis持久化.md](./2026-12-23-第8周第1天-HashMap并发-类加载-B+树回表-Redis持久化.md) | HashMap 与 ConcurrentHashMap；JVM 类加载与双亲委派；InnoDB B+ 树与回表 / 覆盖索引；Redis RDB / AOF / 混合持久化 |
+| 2026-12-24 | 第 8 周第 2 天 | [2026-12-24-第8周第2天-并发锁与volatile-自动配置-分布式锁-消息可靠与幂等.md](./2026-12-24-第8周第2天-并发锁与volatile-自动配置-分布式锁-消息可靠与幂等.md) | synchronized / ReentrantLock 与 volatile；Spring Boot 自动配置；Redis 分布式锁；MQ 消息不丢与幂等 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
