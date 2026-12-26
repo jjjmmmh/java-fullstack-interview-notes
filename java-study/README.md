@@ -63,5 +63,6 @@
 | 2026-12-23 | 第 8 周第 1 天 | [2026-12-23-第8周第1天-HashMap并发-类加载-B+树回表-Redis持久化.md](./2026-12-23-第8周第1天-HashMap并发-类加载-B+树回表-Redis持久化.md) | HashMap 与 ConcurrentHashMap；JVM 类加载与双亲委派；InnoDB B+ 树与回表 / 覆盖索引；Redis RDB / AOF / 混合持久化 |
 | 2026-12-24 | 第 8 周第 2 天 | [2026-12-24-第8周第2天-并发锁与volatile-自动配置-分布式锁-消息可靠与幂等.md](./2026-12-24-第8周第2天-并发锁与volatile-自动配置-分布式锁-消息可靠与幂等.md) | synchronized / ReentrantLock 与 volatile；Spring Boot 自动配置；Redis 分布式锁；MQ 消息不丢与幂等 |
 | 2026-12-25 | 第 8 周第 3 天 | [2026-12-25-第8周第3天-重载重写-ACID-IO多路复用-容器与虚拟机.md](./2026-12-25-第8周第3天-重载重写-ACID-IO多路复用-容器与虚拟机.md) | 重载与重写及动态绑定；事务 ACID 与 undo / redo / 隔离；I/O 多路复用与 select / poll / epoll；Docker 容器与虚拟机 |
+| 2026-12-26 | 第 8 周第 4 天 | [2026-12-26-第8周第4天-反射-NULL-地址栏到页面-进程与线程.md](./2026-12-26-第8周第4天-反射-NULL-地址栏到页面-进程与线程.md) | Java 反射；MySQL 的 NULL 与 `= NULL`、`COUNT`、`NOT IN`；从地址栏输入网址到页面显示；进程与线程 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
