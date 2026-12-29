@@ -66,5 +66,6 @@
 | 2026-12-26 | 第 8 周第 4 天 | [2026-12-26-第8周第4天-反射-NULL-地址栏到页面-进程与线程.md](./2026-12-26-第8周第4天-反射-NULL-地址栏到页面-进程与线程.md) | Java 反射；MySQL 的 NULL 与 `= NULL`、`COUNT`、`NOT IN`；从地址栏输入网址到页面显示；进程与线程 |
 | 2026-12-27 | 第 8 周第 5 天 | [2026-12-27-第8周第5天-值传递-三大范式-scoped-管道与重定向.md](./2026-12-27-第8周第5天-值传递-三大范式-scoped-管道与重定向.md) | Java 值传递与引用传递；MySQL 三大范式与反范式；Vue3 scoped 样式隔离与 :deep()；Linux 标准输入输出、管道与重定向 |
 | 2026-12-28 | 第 8 周第 6 天 | [2026-12-28-第8周第6天-浅拷贝深拷贝-InnoDB与MyISAM-响应式解构-Bean与Component.md](./2026-12-28-第8周第6天-浅拷贝深拷贝-InnoDB与MyISAM-响应式解构-Bean与Component.md) | 浅拷贝与深拷贝；InnoDB 与 MyISAM；Vue3 解构丢失响应式与 toRef / toRefs；@Bean 与 @Component |
+| 2026-12-29 | 第 8 周第 7 天 | [2026-12-29-第8周第7天-ArrayList扩容-UNION-Suspense-缓存预热.md](./2026-12-29-第8周第7天-ArrayList扩容-UNION-Suspense-缓存预热.md) | ArrayList 扩容机制与初始容量；UNION 与 UNION ALL；Vue3 Suspense 与异步依赖；Redis 缓存预热 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
