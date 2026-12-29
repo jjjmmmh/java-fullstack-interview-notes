@@ -6,7 +6,7 @@
 
 根目录的 `README.md` 是两条学习线的总入口。Java 全栈八股文已归档到 `java-study/`。这条 Python / Agent 学习线的入口是本文件，课程文件都放在 `agent-study/` 下面。
 
-资料按天发布。下面的 6 个阶段是总览大纲，用来判断每一周在为什么而学、最后交到哪个项目里。每天的正文按发布进度补齐。当前进度是第 2 周第 12 天：Day 1 见 [第 1 周第 1 天](week-01/day-01/README.md)，Day 2 见 [第 1 周第 2 天](week-01/day-02/README.md)，Day 3 见 [第 1 周第 3 天](week-01/day-03/README.md)，Day 4 见 [第 1 周第 4 天](week-01/day-04/README.md)，Day 5 见 [第 1 周第 5 天](week-01/day-05/README.md)，Day 6 见 [第 1 周第 6 天](week-01/day-06/README.md)，Day 7 见 [第 1 周第 7 天](week-01/day-07/README.md)，Day 8 见 [第 2 周第 8 天](week-02/day-08/README.md)，Day 9 见 [第 2 周第 9 天](week-02/day-09/README.md)，Day 10 见 [第 2 周第 10 天](week-02/day-10/README.md)，Day 11 见 [第 2 周第 11 天](week-02/day-11/README.md)，今天读 [第 2 周第 12 天](week-02/day-12/README.md)。
+资料按天发布。下面的 6 个阶段是总览大纲，用来判断每一周在为什么而学、最后交到哪个项目里。每天的正文按发布进度补齐。当前进度是第 2 周第 13 天：Day 1 见 [第 1 周第 1 天](week-01/day-01/README.md)，Day 2 见 [第 1 周第 2 天](week-01/day-02/README.md)，Day 3 见 [第 1 周第 3 天](week-01/day-03/README.md)，Day 4 见 [第 1 周第 4 天](week-01/day-04/README.md)，Day 5 见 [第 1 周第 5 天](week-01/day-05/README.md)，Day 6 见 [第 1 周第 6 天](week-01/day-06/README.md)，Day 7 见 [第 1 周第 7 天](week-01/day-07/README.md)，Day 8 见 [第 2 周第 8 天](week-02/day-08/README.md)，Day 9 见 [第 2 周第 9 天](week-02/day-09/README.md)，Day 10 见 [第 2 周第 10 天](week-02/day-10/README.md)，Day 11 见 [第 2 周第 11 天](week-02/day-11/README.md)，Day 12 见 [第 2 周第 12 天](week-02/day-12/README.md)，今天读 [第 2 周第 13 天](week-02/day-13/README.md)。
 
 主线语言是 Python。第 7–8 周会对照了解 Spring AI / LangChain4j，方便在 Java 面试里讲清同一套工作流；课程作业和作品集仍用 Python 完成。
 
@@ -36,7 +36,7 @@
 
 ### 第 1–2 周：建立 LLM 与 Prompt 基础
 
-**状态：** 进行中（Day 1–11 已发布）。Day 1 先把 Python 工程环境和一次大模型请求做扎实。Day 2 接着讲 Token、上下文窗口、流式输出和幻觉边界。Day 3 讲 Prompt 工程基础：任务拆解、角色约束、Few-shot 与 CoT。Day 4 讲结构化输出：把审查结果收成 JSON，用 JSON Schema 说明字段，再用 Pydantic 做运行时校验，失败时有限次重试或明确兜底。Day 5 讲 ReAct：推理和行动交替。用 Pydantic 约束每一步，本地只读工具查证代码，并写死步数上限、未知工具拦截、参数校验、Observation 截断和重复动作检测。Day 6 讲 Temperature 等采样参数、Prompt 模板化与版本号，以及超时、错误分类、指数退避重试和明确失败兜底。Day 7 做第 1 周收官实战：解析 Unified Git Diff，过滤 lockfile 等不宜送审的文件，按 Hunk 和 Token 预算分块，截断时显式标记，并汇总成代码审查小工具 v1。Day 8 进入第 2 周：把多块审查结果收成 Map-Reduce 汇总，用确定性代码做行号落地校验、去重，并在部分块失败时降级为 `partial`，保留成功块结果且不宣称「无问题」。Day 9 继续第 2 周：为单块代码审查固定 Rubric 类别和严重级别，用 Few-shot 同时示范「有问题」和「没有问题」，再把已知别名归一、把未知类别和解析失败拦在进入 Day 8 汇总之前。Day 10 把 Day 9 归一后的单块结果接入 Day 8 汇总，生成最终结构化审查报告，并区分「没有报告问题」「部分失败」和「全部失败」。Day 11 把 Day 7 的 Diff 文件入口和过滤记账接到 Day 10 的最终报告上，同时输出 Markdown 与 JSON，并用退出码区分输入错误、审查不完整和审查完整。结构化输出和代码审查小工具在这两周内完成。
+**状态：** 进行中（Day 1–13 已发布）。Day 1 先把 Python 工程环境和一次大模型请求做扎实。Day 2 接着讲 Token、上下文窗口、流式输出和幻觉边界。Day 3 讲 Prompt 工程基础：任务拆解、角色约束、Few-shot 与 CoT。Day 4 讲结构化输出：把审查结果收成 JSON，用 JSON Schema 说明字段，再用 Pydantic 做运行时校验，失败时有限次重试或明确兜底。Day 5 讲 ReAct：推理和行动交替。用 Pydantic 约束每一步，本地只读工具查证代码，并写死步数上限、未知工具拦截、参数校验、Observation 截断和重复动作检测。Day 6 讲 Temperature 等采样参数、Prompt 模板化与版本号，以及超时、错误分类、指数退避重试和明确失败兜底。Day 7 做第 1 周收官实战：解析 Unified Git Diff，过滤 lockfile 等不宜送审的文件，按 Hunk 和 Token 预算分块，截断时显式标记，并汇总成代码审查小工具 v1。Day 8 进入第 2 周：把多块审查结果收成 Map-Reduce 汇总，用确定性代码做行号落地校验、去重，并在部分块失败时降级为 `partial`，保留成功块结果且不宣称「无问题」。Day 9 继续第 2 周：为单块代码审查固定 Rubric 类别和严重级别，用 Few-shot 同时示范「有问题」和「没有问题」，再把已知别名归一、把未知类别和解析失败拦在进入 Day 8 汇总之前。Day 10 把 Day 9 归一后的单块结果接入 Day 8 汇总，生成最终结构化审查报告，并区分「没有报告问题」「部分失败」和「全部失败」。Day 11 把 Day 7 的 Diff 文件入口和过滤记账接到 Day 10 的最终报告上，同时输出 Markdown 与 JSON，并用退出码区分输入错误、审查不完整和审查完整。Day 12 把每一块的模拟回复换成模型调用，区分 simulate、dry-run、本机 stub 和 live，并在超时、HTTP 错误或回复不是 JSON 时把该块记为失败。Day 13 检查调用成功之后的回复能不能当成审查结果：去掉单独的代码块标记，截断时不补括号，字段不合格时不丢掉坏条目来制造空结果，并且格式修复最多一次。结构化输出和代码审查小工具在这两周内完成。
 
 **学习内容**
 
@@ -391,5 +391,6 @@ git commit && git push 到 main
 | Day 10 | 2026-12-26 | 把单块归一结果接入汇总，生成最终结构化审查报告 | 进行中 / 待提交作业 | [学习资料](week-02/day-10/README.md) | [homework/](week-02/day-10/homework/) | [review.md](week-02/day-10/review.md) |
 | Day 11 | 2026-12-27 | 从 Diff 文件走到最终报告：命令行入口、跳过文件记账与退出码 | 进行中 / 待提交作业 | [学习资料](week-02/day-11/README.md) | [homework/](week-02/day-11/homework/) | [review.md](week-02/day-11/review.md) |
 | Day 12 | 2026-12-28 | 把每一块的模拟回复换成模型调用：dry-run、超时与失败记账 | 进行中 / 待提交作业 | [学习资料](week-02/day-12/README.md) | [homework/](week-02/day-12/homework/) | [review.md](week-02/day-12/review.md) |
+| Day 13 | 2026-12-29 | 模型回复回来之后：代码块、截断、字段校验与最多一次格式修复 | 进行中 / 待提交作业 | [学习资料](week-02/day-13/README.md) | [homework/](week-02/day-13/homework/) | [review.md](week-02/day-13/review.md) |
 
-从 Day 1 开始：[第 1 周第 1 天](week-01/day-01/README.md)。当前进度：[第 2 周第 12 天](week-02/day-12/README.md)。
+从 Day 1 开始：[第 1 周第 1 天](week-01/day-01/README.md)。当前进度：[第 2 周第 13 天](week-02/day-13/README.md)。
