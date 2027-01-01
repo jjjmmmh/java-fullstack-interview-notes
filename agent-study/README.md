@@ -6,7 +6,7 @@
 
 根目录的 `README.md` 是两条学习线的总入口。Java 全栈八股文已归档到 `java-study/`。这条 Python / Agent 学习线的入口是本文件，课程文件都放在 `agent-study/` 下面。
 
-资料按天发布。下面的 6 个阶段是总览大纲，用来判断每一周在为什么而学、最后交到哪个项目里。每天的正文按发布进度补齐。当前进度是第 3 周第 15 天：Day 1 见 [第 1 周第 1 天](week-01/day-01/README.md)，Day 2 见 [第 1 周第 2 天](week-01/day-02/README.md)，Day 3 见 [第 1 周第 3 天](week-01/day-03/README.md)，Day 4 见 [第 1 周第 4 天](week-01/day-04/README.md)，Day 5 见 [第 1 周第 5 天](week-01/day-05/README.md)，Day 6 见 [第 1 周第 6 天](week-01/day-06/README.md)，Day 7 见 [第 1 周第 7 天](week-01/day-07/README.md)，Day 8 见 [第 2 周第 8 天](week-02/day-08/README.md)，Day 9 见 [第 2 周第 9 天](week-02/day-09/README.md)，Day 10 见 [第 2 周第 10 天](week-02/day-10/README.md)，Day 11 见 [第 2 周第 11 天](week-02/day-11/README.md)，Day 12 见 [第 2 周第 12 天](week-02/day-12/README.md)，Day 13 见 [第 2 周第 13 天](week-02/day-13/README.md)，Day 14 见 [第 2 周第 14 天](week-02/day-14/README.md)，今天读 [第 3 周第 15 天](week-03/day-15/README.md)。
+资料按天发布。下面的 6 个阶段是总览大纲，用来判断每一周在为什么而学、最后交到哪个项目里。每天的正文按发布进度补齐。当前进度是第 3 周第 16 天：Day 1 见 [第 1 周第 1 天](week-01/day-01/README.md)，Day 2 见 [第 1 周第 2 天](week-01/day-02/README.md)，Day 3 见 [第 1 周第 3 天](week-01/day-03/README.md)，Day 4 见 [第 1 周第 4 天](week-01/day-04/README.md)，Day 5 见 [第 1 周第 5 天](week-01/day-05/README.md)，Day 6 见 [第 1 周第 6 天](week-01/day-06/README.md)，Day 7 见 [第 1 周第 7 天](week-01/day-07/README.md)，Day 8 见 [第 2 周第 8 天](week-02/day-08/README.md)，Day 9 见 [第 2 周第 9 天](week-02/day-09/README.md)，Day 10 见 [第 2 周第 10 天](week-02/day-10/README.md)，Day 11 见 [第 2 周第 11 天](week-02/day-11/README.md)，Day 12 见 [第 2 周第 12 天](week-02/day-12/README.md)，Day 13 见 [第 2 周第 13 天](week-02/day-13/README.md)，Day 14 见 [第 2 周第 14 天](week-02/day-14/README.md)，Day 15 见 [第 3 周第 15 天](week-03/day-15/README.md)，今天读 [第 3 周第 16 天](week-03/day-16/README.md)。
 
 主线语言是 Python。第 7–8 周会对照了解 Spring AI / LangChain4j，方便在 Java 面试里讲清同一套工作流；课程作业和作品集仍用 Python 完成。
 
@@ -15,7 +15,7 @@
 | 阶段 | 周次 | 主题 | 交付物 | 状态 |
 | --- | --- | --- | --- | --- |
 | 1 | 第 1–2 周 | 建立 LLM 与 Prompt 基础 | 结构化「代码审查」小工具 | 资料已发布完（Day 1–14） |
-| 2 | 第 3–4 周 | 完整 RAG 搜索系统 | 企业知识库问答 Agent | 进行中（Day 15 已发布） |
+| 2 | 第 3–4 周 | 完整 RAG 搜索系统 | 企业知识库问答 Agent | 进行中（Day 16 已发布） |
 | 3 | 第 5–6 周 | Function Calling、Tool Use 与手写 Agent Loop | 智能客服工单 Agent + NL2SQL 只读查询模块 | 未发布 |
 | 4 | 第 7–8 周 | 用 LangGraph 做确定性工作流 | 可恢复、可审计、可追踪的工作流 | 未发布 |
 | 5 | 第 9–10 周 | 补生产化能力 | 监控面板、成本统计、错误率、限流与自动化部署 | 未发布 |
@@ -51,7 +51,7 @@
 
 ### 第 3–4 周：完整 RAG 搜索系统
 
-**状态：** 进行中（Day 15 已发布）。Day 15 讲 RAG 是什么，以及 Markdown / PDF 的解析、清洗和分块：切块保留文件名、标题路径或页码，抽不出文字的文件要记账。
+**状态：** 进行中（Day 16 已发布）。Day 15 讲 RAG 是什么，以及 Markdown / PDF 的解析、清洗和分块：切块保留文件名、标题路径或页码，抽不出文字的文件要记账。Day 16 讲 Embedding：把切块变成向量，用余弦相似度比较，并保留来源；教学字符向量不是训练过的语义模型。
 
 **学习内容**
 
@@ -394,5 +394,6 @@ git commit && git push 到 main
 | Day 13 | 2026-12-29 | 模型回复回来之后：代码块、截断、字段校验与最多一次格式修复 | 进行中 / 待提交作业 | [学习资料](week-02/day-13/README.md) | [homework/](week-02/day-13/homework/) | [review.md](week-02/day-13/review.md) |
 | Day 14 | 2026-12-30 | 第 2 周收官：把代码审查小工具收成一次可核对的交付 | 进行中 / 待提交作业 | [学习资料](week-02/day-14/README.md) | [homework/](week-02/day-14/homework/) | [review.md](week-02/day-14/review.md) |
 | Day 15 | 2026-12-31 | RAG 是什么，以及 Markdown / PDF 的解析、清洗与分块 | 进行中 / 待提交作业 | [学习资料](week-03/day-15/README.md) | [homework/](week-03/day-15/homework/) | [review.md](week-03/day-15/review.md) |
+| Day 16 | 2027-01-01 | Embedding 是什么，以及怎样把切块变成可以比较的向量 | 进行中 / 待提交作业 | [学习资料](week-03/day-16/README.md) | [homework/](week-03/day-16/homework/) | [review.md](week-03/day-16/review.md) |
 
-从 Day 1 开始：[第 1 周第 1 天](week-01/day-01/README.md)。当前进度：[第 3 周第 15 天](week-03/day-15/README.md)。
+从 Day 1 开始：[第 1 周第 1 天](week-01/day-01/README.md)。当前进度：[第 3 周第 16 天](week-03/day-16/README.md)。
