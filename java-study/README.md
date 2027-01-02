@@ -70,5 +70,6 @@
 | 2026-12-30 | 第 9 周第 1 天 | [2026-12-30-第9周第1天-Stream-唯一索引-事件修饰符-启动流程.md](./2026-12-30-第9周第1天-Stream-唯一索引-事件修饰符-启动流程.md) | Java Stream 的惰性求值与中间/终止操作；唯一索引与普通索引及 NULL；Vue3 事件修饰符；Spring Boot 启动流程 |
 | 2026-12-31 | 第 9 周第 2 天 | [2026-12-31-第9周第2天-Comparable与Comparator-EXISTS与IN-params与query-exec与attach.md](./2026-12-31-第9周第2天-Comparable与Comparator-EXISTS与IN-params与query-exec与attach.md) | Comparable 与 Comparator；EXISTS 与 IN、NOT IN 与 NULL；Vue Router 的 params 与 query；docker exec 与 docker attach |
 | 2027-01-01 | 第 9 周第 3 天 | [2027-01-01-第9周第3天-枚举与枚举单例-前缀索引-Transition-resultMap.md](./2027-01-01-第9周第3天-枚举与枚举单例-前缀索引-Transition-resultMap.md) | 枚举与枚举单例；MySQL 前缀索引；Vue3 Transition 与 TransitionGroup；MyBatis resultType 与 resultMap |
+| 2027-01-02 | 第 9 周第 4 天 | [2027-01-02-第9周第4天-HashSet-索引合并-透传属性-正反向代理.md](./2027-01-02-第9周第4天-HashSet-索引合并-透传属性-正反向代理.md) | HashSet、LinkedHashSet 与 TreeSet；MySQL 索引合并；Vue3 透传属性与 inheritAttrs；正向代理与反向代理 |
 
 后续新的一天会按 `YYYY-MM-DD-第X周第Y天-主题.md` 追加，并更新本表。
